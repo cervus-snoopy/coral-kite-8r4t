@@ -1,4 +1,6 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
+// Paper Kite Post hand-in (Node 22, standard library only): a bright sky-mail
+// roguelike deckbuilder — draft stamp cards, spend Postage, ride the delivery
+// route across 15 sky islands, and face the Grand Postmaster. The game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
